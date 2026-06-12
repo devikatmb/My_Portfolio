@@ -1,76 +1,134 @@
-# My Portfolio
 ## Tools Installed
-- Cursor IDE - A desktop coding application
-- Git - Installed from git-scm.com. 
-  Works behind the scenes on the laptop.
-  Connected successfully to GitHub account.
-- Git Bash - Came along with Git installation.
-  This is what I actually used as terminal.
+
+### Cursor IDE
+
+* A desktop coding application
+
+### Git
+
+* Installed from git-scm.com
+* Works behind the scenes on the laptop
+* Connected successfully to GitHub account
+
+### Git Bash
+
+* Came along with Git installation
+* Used as the primary terminal for Git commands
 
 ## Tools Used
-- GitHub (browser) - To store files online
-- Git Bash - To connect laptop to GitHub
-- PowerShell - To finally push files to GitHub
 
-## My Journey - Step by Step
+### GitHub (Browser)
 
-Step 1: Read the instructions
-- Received the task and understood what to do
+* Used to store files online
+* Created and managed repositories
+* Used to edit the README file directly in the browser
 
-Step 2: Installed Cursor IDE
-- Went to cursor.com and downloaded it
-- It took more than 10 minutes to install
-- Finally figured out how to open it 
-  as a desktop app
+### Git Bash
 
-Step 3: Tried to find Extensions in Cursor
-- Searched for Claude Code extension
-- Searched for Codex extension
-- Could not find either of them in marketplace
+* Used to connect the laptop to GitHub
+* Ran Git commands for version control
 
-Step 4: Created GitHub account and repository
-- Went to github.com and created an account
-- Created a public repository called My_Portfolio
+### PowerShell
 
-## 3 Ways I Tried to Push README to GitHub
+* Used to complete the initial push to GitHub
 
-Way 1 - Directly on GitHub (browser)
-- Created README file directly on GitHub website
-- Typed content and clicked Commit
-- This WORKED but was not the technical way
-- Limitation: Cannot use coding tools this way
+### Cursor IDE
 
-Way 2 - Through Cursor Terminal
-- Opened terminal in Cursor
-- Typed git init command
-- FAILED because Git was was installed but 
-  not connected to GitHub at that point
-- Reason for failure: The connection between 
-  Git and GitHub was established only later after trying way 3
+* Used to update the README file after discovering available AI models
+* Used to explore available AI coding models and development features
+* Found that both Codex and Claude models are available through Cursor's Model Settings
 
-Way 3 - Through Git Bash and PowerShell
-- Installed Git Bash from git-scm.com
-- Opened Git Bash and ran these commands:
-  - git init
-  - git remote add origin
-  - Created README.md file
-  - git add README.md
-  - git commit
-  - git branch -M main
-  - git push origin main
-- FAILED in Git Bash because could not 
-  paste Personal Access Token
-- Switched to PowerShell
-- Generated Personal Access Token from GitHub
-- Used token as password
-- This WORKED successfully!
+---
 
-## What I Learned
-- How to install developer tools
-- How to create a GitHub account and repository
-- How to try multiple approaches when stuck
-- How to use Git Bash and PowerShell
-- How to generate and use Personal Access Token
-- Connection between Git, GitHub, Cursor, Codex, Claude and how they are used for junior growth marketing specialist role
-- Git works behind the scenes and needs to be connected to GitHub account to function
-- Patience and problem solving are more important than getting it right the first time
+# My Journey - Step by Step
+
+## Step 1: Read the Instructions
+
+* Received the task and understood what needed to be done
+
+## Step 2: Installed Cursor IDE
+
+* Visited cursor.com and downloaded Cursor
+* Installation took more than 10 minutes
+* Figured out how to launch it as a desktop application
+
+## Step 3: Explored AI Models in Cursor
+
+* Initially searched for Claude Code and Codex extensions in the marketplace
+* Could not find them as installable extensions
+* Later discovered that both Claude and Codex models are available directly through Cursor's Model Settings
+
+## Step 4: Created GitHub Account and Repository
+
+* Created a GitHub account
+* Created a public repository named **My_Portfolio**
+
+---
+
+# How I Created and Updated the README
+
+## Step 1 - Pushed an Empty README Using Git Commands
+
+* Created an empty README.md file locally
+* Used Git commands to initialize the repository and connect it to GitHub
+* Successfully pushed the empty README file to the remote repository
+
+## Step 2 - Edited the README in GitHub Browser
+
+* Opened the repository on GitHub
+* Edited the README file directly in the browser
+* Committed the changes through the GitHub interface
+
+## Step 3 - Updated the README Using Cursor
+
+* Continued exploring Cursor features
+* Found that Codex and Claude models were available through Cursor's Model Settings
+* Updated the README file in Cursor to include this information
+* Committed and pushed the updated README to the remote GitHub repository
+
+---
+
+# Git Commands Used
+
+```bash
+git init
+git remote add origin
+git add README.md
+git commit
+git branch -M main
+git push origin main
+```
+
+### Challenge Encountered
+
+* Git Bash could not properly handle pasting the GitHub Personal Access Token during authentication
+
+### Solution
+
+* Switched to PowerShell
+* Generated a Personal Access Token on GitHub
+* Used the token for authentication
+
+### Result
+
+* Successfully pushed the repository to GitHub
+
+---
+
+# What I Learned
+
+* How to install developer tools
+* How to create a GitHub account and repository
+* How Git and GitHub work together
+* How to use Git Bash and PowerShell
+* How to generate and use a GitHub Personal Access Token
+* How to edit files directly on GitHub and locally through Cursor
+* How to troubleshoot issues by trying multiple approaches
+* How Cursor IDE provides access to AI coding models such as Claude and Codex through Model Settings
+* The relationship between Git, GitHub, Cursor, Claude, and Codex in a development workflow
+* Git operates locally and must be connected to GitHub for remote collaboration and code storage
+* Patience and problem-solving are often more important than getting everything right on the first attempt
+
+# Reflection
+
+This exercise helped me understand the practical workflow of setting up development tools, connecting Git to GitHub, working with repositories, and updating files through different methods. I learned how to push files using Git commands, edit content directly in GitHub, and use Cursor to make further improvements before pushing updates to the remote repository. I also learned that technical tasks often require experimentation, troubleshooting, and persistence before reaching a successful outcome.
